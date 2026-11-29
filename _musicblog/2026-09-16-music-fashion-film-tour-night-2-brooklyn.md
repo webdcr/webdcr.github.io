@@ -3,7 +3,7 @@ layout: blogpost
 title: Music, Fashion, Film Tour (Night 2, Brooklyn)
 author: rydercuch
 date: 2026-09-16T01:17:00-04:00
-permalink: ''
+permalink: musicfashionfilm
 ---
 
 Mirror-backed visuals and lighting. I felt like [music](https://open.spotify.com/track/6gPbjxlebqkFyCaLY4SRVm?si=a086118d568243c2) with you [underscores](https://open.spotify.com/artist/7HfUJxeVTgrvhk0eWHFzV7?si=cAxJHwwlRPGn5PJJwSASXg)\_

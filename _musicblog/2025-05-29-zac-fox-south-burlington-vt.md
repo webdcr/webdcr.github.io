@@ -3,7 +3,7 @@ layout: blogpost
 title: Zack Fox @ South Burlington VT
 author: rydercuch
 date: 2025-05-29T01:54:00-04:00
-permalink: zacfoxvt
+permalink: zackfoxvt
 ---
 
 [set highlight](https://open.spotify.com/track/5JYbPUFjUn0i8BQy1C5JTs?si=c3041548117c4aaf)

@@ -6,6 +6,8 @@ date: 2026-05-16T01:47:00-04:00
 permalink: palomosa2026
 ---
 
+[Palomosa](https://palomosa.com/en) had such an amazing lineup this year! Here are  some highlights from day 3!
+
 [Sophia Stel](https://open.spotify.com/artist/18w9tq3c2x11niEFNYqeex?si=APHq234hRjCJ0dC7vywLtw) ‪‪❤︎‬
 
 [set highlight](https://open.spotify.com/track/2zeOTTt5w7lSwKtbUXcnTQ?si=9d5e093304e34c43) ♪

@@ -1,6 +1,6 @@
 ---
 layout: blogpost
-title: palomosa 2026 highlights
+title: Palomosa Festival (Day 3) Highlights
 author: ryder-cuch
 date: 2026-05-16T01:47:00-04:00
 permalink: palomosa2026

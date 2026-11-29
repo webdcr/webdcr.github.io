@@ -1,6 +1,6 @@
 ---
 layout: newspost
-title: Malcolm X Interview (January 26, 1965) test
+title: Malcolm X Interview (January 26, 1965)
 date: 2020-07-14T03:12:41-04:00
 author: WebDCR
 categories:

@@ -1,10 +1,10 @@
 ---
 layout: newspost
-title: Malcolm X Interview (January 26, 1965)
-date: '2020-07-14T03:12:41-04:00'
-categories:
-- Taped Shows
+title: Malcolm X Interview (January 26, 1965) test
+date: 2020-07-14T03:12:41-04:00
 author: WebDCR
+categories:
+  - Taped Shows
 ---
 
 <p>In January 1965, Malcolm X visited Dartmouth at the invitation of the Undergraduate Council to give a speech titled “The Black Revolution in America”. His speech, given to a packed Spaulding Auditorium, was not preserved, but the day after his speech, Malcolm gave an extended interview to WDCR. </p>

@@ -1,7 +1,7 @@
 ---
 layout: blogpost
 title: Music, Fashion, Film Tour (Night 2, Brooklyn)
-author: rydercuch
+author: ryder-cuch
 date: 2026-09-16T01:17:00-04:00
 permalink: musicfashionfilm
 ---

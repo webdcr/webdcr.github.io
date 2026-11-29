@@ -1,6 +1,6 @@
 ---
 layout: blogpost
-title: Zac Fox @ South Burlington VT
+title: Zack Fox @ South Burlington VT
 author: rydercuch
 date: 2025-05-29T01:54:00-04:00
 permalink: zacfoxvt

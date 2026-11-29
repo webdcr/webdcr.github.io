@@ -1,4 +1,4 @@
 ---
 name: Ryder Cuch '28
-author_id: rydercuch
+author_id: ryder-cuch
 ---

@@ -26,6 +26,10 @@ collections:
         choose_url: true
     sortable_fields: [name]
     fields:
+      - label: Layout
+        name: layout
+        widget: hidden
+        default: author
       - label: Name
         name: name
         widget: string

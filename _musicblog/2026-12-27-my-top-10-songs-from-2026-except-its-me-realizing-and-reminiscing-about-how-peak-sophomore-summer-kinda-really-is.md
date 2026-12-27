@@ -6,34 +6,34 @@ date: ''
 permalink: rydertop2026songs
 ---
 
-so happy new years readers. I hope everybodys ears were just as blessed as mine this year₊˚⊹⋆˙౨ৎ˚⟡˖ ࣪
+happy new years webdcr blawg... so I hope everybodys ears were just as blessed as mine this year₊˚⊹⋆˙౨ৎ˚⟡˖ ࣪
 
-it was a good year for music and my playlists... so its naturally really hard to make a top 10 list... so these arent necessarily in order i suppose...
+it was a good year for music and my playlists... so its naturally really hard to make a top 10 list... so these arent necessarily in order 
+
+[check it out](https://open.spotify.com/playlist/3RfOS3h9TrBg62I5XCixUZ?si=aaf49d898b584235)!
 
 ![](/assets/audio/news/fax.png)
 
-[check it out](https://open.spotify.com/playlist/3RfOS3h9TrBg62I5XCixUZ?si=aaf49d898b584235)
-
 1. **Kim Petras -** **[Need For Speed](https://open.spotify.com/track/1b104gnwd0zxCIhZPNLyf8)**
-_get them bottles poppin_
+_Get them bottles poppin', we got another hit_
 2. **Blues Traveler -** **[Run-Around](https://open.spotify.com/track/500Tkm3vJmVtdUwdCVxCTb)**
 _Oh i like coffee, i like tea_
 3. **underscores -** **[Hollywood Forever](https://open.spotify.com/track/3TpzJRU45jUPloLx6LKWcj)**
-_Don't you wanna?_
+_Don't you wannaa?_
 4. **Frost Children -** **[2 LØVE](https://open.spotify.com/track/1sNnP9KB0arn9stoXGEx2A)**
-_one night, two love_
+_One night, Two love_
 5. **French Montana, Swae Lee -** **[Unforgettable](https://open.spotify.com/track/3B54sVLJ402zGa6Xm4YGNe)**
-_why not?_
+_Why not?_
 6. **Spandau Ballet -** **[True](https://open.spotify.com/track/10I09MLZCY4pK37XxAfkw0)**
 _I know this much is true_
 7. **Jimmy Buffett -** **[Boat Drinks](https://open.spotify.com/track/4VJHw4VLJTx4IC0xFQz7Gh)**
-_I gotta go where its warm_
+_I gotta go where it's warm_
 8. **Deorro, DyCy, Adrian Delgado -** **[Perdoname](https://open.spotify.com/track/5cR7culxUEPLhzIC0KWAH1)**
-alright alright i'll bring it back
+Alright alright, I'll bring it back
 9. **Fcukers -** **[if you wanna party, come over to my house](https://open.spotify.com/track/0snzpWpjUj6dxRFrsNQOZs)**
 _If you wannaa_
-10. **Cece Natalie -** **[754](https://open.spotify.com/track/1KOv9Wf7Kc0hoVooMfhrVJ)**
-**Where are you now? Watch it go down**
+10. **Cece Natalie -** **[Tennis Court](https://open.spotify.com/track/33cHdg268lMi5XqqwSd5nb?si=025f94d88021411b)**
+_I love it_
 
 _thanks for watching! please like and subscribe!₊˚✩_
 

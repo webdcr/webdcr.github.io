@@ -6,13 +6,13 @@ date: ''
 permalink: rydertop2026songs
 ---
 
-happy new years webdcr blawg... so I hope everybodys ears were just as blessed as mine this year₊˚⊹⋆˙౨ৎ˚⟡˖ ࣪
+Happy holidays and happy new years Webdcr blawg. I hope everybodys ears were just as blessed as mine this year₊˚⊹⋆˙౨ৎ˚⟡˖ ࣪
 
-it was a good year for music and my playlists... so its naturally really hard to make a top 10 list... so these arent necessarily in order 
-
-[check it out](https://open.spotify.com/playlist/3RfOS3h9TrBg62I5XCixUZ?si=aaf49d898b584235)!
+It was a good year for music and my playlists... so its naturally really hard to make a top 10 list... so these arent necessarily in order...
 
 ![](/assets/audio/news/fax.png)
+
+[check it out](https://open.spotify.com/playlist/3RfOS3h9TrBg62I5XCixUZ?si=aaf49d898b584235)!
 
 1. **Kim Petras -** **[Need For Speed](https://open.spotify.com/track/1b104gnwd0zxCIhZPNLyf8)**
 _Get them bottles poppin', we got another hit_

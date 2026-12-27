@@ -2,7 +2,7 @@
 layout: blogpost
 title: my top 10 songs from 2026 except its me realizing and reminiscing about how peak sophomore summer kinda really is
 author: ryder-cuch
-date: ''
+date: 2026-12-27T07:26:00-07:00
 permalink: rydertop2026songs
 ---
 
